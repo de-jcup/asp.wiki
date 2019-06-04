@@ -1,0 +1,32 @@
+== Welcome to the ASP wiki!
+
+ASP stands for `Asciidoctor Server Protocol`. It shall provide editors the possibity to have an easy to use asciidoctor server which brings up all dependencies, but runs inside another JVM.
+
+=== Benefits
+- Very easy to upgrade server dependencies, because nearly no additional dependencies are inside server, so when a 
+  new asciidoctorj variant comes up, it's pretty easys to adopt.
+- Server and Editor become independent
+- Outside JVM, so doesn't consume IDE JVM memory (e.g. when Eclipse or IntelliJ are doing an embedded approach)
+- Could be used in other languages where no direct asciidoctor support is available
+- Should be faster than always launching new processes
+- No real installation necessary, just copy jar..., so easy to deploy 
+
+=== Current state of development
+*EARLY ALPHA*
+
+=== How can I build a Server distribution?
+----
+./gradlew buildDist
+----
+
+=== How can I start the Server distribution?
+To start the server, just execute
+----
+$repositoryDir/asp-server-asciidoctorj/build/libs$java -jar asp-server-asciidoctorj-0.0.1.jar
+----
+
+=== How can I write a client?
+Please look at 
+https://github.com/de-jcup/asp/blob/master/asp-client-java/src/test/java/de/jcup/asp/client/AspClientTestMain.java
+
+
