@@ -1,6 +1,7 @@
 :toc:
-
-== Risk of fake ASP as man-in-the middle malware deployment (Attacker must have access to developer system)
+== Risk estimations 
+=== Attacker has already access to developer system
+==== Fake ASP as man-in-the middle malware deployment
 image::https://user-images.githubusercontent.com/11644753/60132737-682d4380-979c-11e9-887c-6c1131c2f14d.png[risk of man-in-the middle malware deployment]
 
 This kind of risk cannot be mitigated: When an attacker has already access to system and is able to kill running ASP instance and replace by another one he/she is even able to do much more things then...
