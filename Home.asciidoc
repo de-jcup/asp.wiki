@@ -4,7 +4,7 @@ ASP stands for `Asciidoctor Server Protocol`. It shall provide editors the possi
 
 == Concept of conversion by ASP
 image::https://user-images.githubusercontent.com/11644753/60133540-daeaee80-979d-11e9-9111-4136dfb3d367.png[conversion concept]
-
+<!-- see https://github.com/de-jcup/asp/issues/11#issue-460642778 -->
 === Benefits
 - Very easy to upgrade server dependencies, because nearly no additional dependencies are inside server, so when a 
   new asciidoctorj variant comes up, it's pretty easys to adopt.
