@@ -1,0 +1,5 @@
+:toc:
+
+== Prevent ASP as man-in-the middle malware deployment
+image::https://user-images.githubusercontent.com/11644753/60132737-682d4380-979c-11e9-887c-6c1131c2f14d.png[risk of man-in-the middle malware deployment]
+see https://github.com/de-jcup/asp/issues/10
