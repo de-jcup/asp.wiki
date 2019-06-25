@@ -2,6 +2,9 @@
 
 ASP stands for `Asciidoctor Server Protocol`. It shall provide editors the possibity to have an easy to use asciidoctor server which brings up all dependencies, but runs inside another JVM.
 
+== Concept of conversion by ASP
+image::https://user-images.githubusercontent.com/11644753/60133540-daeaee80-979d-11e9-9111-4136dfb3d367.png[conversion concept]
+
 === Benefits
 - Very easy to upgrade server dependencies, because nearly no additional dependencies are inside server, so when a 
   new asciidoctorj variant comes up, it's pretty easys to adopt.
@@ -12,7 +15,7 @@ ASP stands for `Asciidoctor Server Protocol`. It shall provide editors the possi
 - No real installation necessary, just copy jar..., so easy to deploy 
 
 === Current state of development
-*EARLY ALPHA*
+*Beta*
 
 === How can I build a Server distribution?
 ----
