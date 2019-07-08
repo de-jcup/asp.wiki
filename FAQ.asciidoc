@@ -1,0 +1,24 @@
+:toc:
+== FAQ
+=== How can I build a Server distribution?
+----
+./gradlew buildDist
+----
+=== Is there a ready to use distribution available inside a maven repository?
+Yes, currently available at private repo
+https://dl.bintray.com/de-jcup/asp
+
+
+=== How can I start the Server distribution?
+To start the server, just execute
+----
+$repositoryDir/asp-server-asciidoctorj/build/libs$java -jar asp-server-asciidoctorj-0.0.1.jar
+----
+
+=== How can I write a client?
+Please look at 
+https://github.com/de-jcup/asp/blob/master/asp-client-java/src/test/java/de/jcup/asp/client/AspClientTestMain.java
+
+=== How can I launch a server outside my running JVM?
+Plese look at 
+https://github.com/de-jcup/asp/blob/master/asp-doc/src/test/java/de/jcup/asp/example/ExternalProcessExample.java
