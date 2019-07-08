@@ -1,3 +1,5 @@
+:toc:
+
 == Welcome to the ASP wiki!
 
 ASP stands for `Asciidoctor Server Protocol`. It shall provide editors the possibity to have an easy to use asciidoctor server which brings up all dependencies, but runs inside another JVM.
