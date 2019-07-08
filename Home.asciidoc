@@ -33,4 +33,6 @@ $repositoryDir/asp-server-asciidoctorj/build/libs$java -jar asp-server-asciidoct
 Please look at 
 https://github.com/de-jcup/asp/blob/master/asp-client-java/src/test/java/de/jcup/asp/client/AspClientTestMain.java
 
-
+=== How can I launch a server outside my running JVM?
+Plese look at 
+https://github.com/de-jcup/asp/blob/master/asp-doc/src/test/java/de/jcup/asp/example/ExternalProcessExample.java
